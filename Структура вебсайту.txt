@@ -1,0 +1,19 @@
+[ HEADER: Formula 1 Fan Site ]
+[ NAV: Головна | Інформація (Команди, Пілоти, Grid) ]
+____________________________________________________
+| MAIN (Grid Layout)              | ASIDE (Sidebar)|
+| [ SECTION: Content ]            | Цікаві факти   |
+|   - Article: Що таке F1         |                |
+|   - Article: Популярність F1    |                |
+|                                 |                |
+| [ SECTION: Table ]              |                |
+|   - Таблиця команд              |                |
+|                                 |                |
+| [ SECTION: Media ]              |                |
+|   - Video & Audio               |                |
+|                                 |                |
+| [ SECTION: Form ]               |                |
+|   - Реєстрація                  |                |
+____________________________________________________
+[ FOOTER: © 2026 Formula 1 Fan Site ]
+[ FIXED-BOX: Логотип FIA (нижній кут) ]
