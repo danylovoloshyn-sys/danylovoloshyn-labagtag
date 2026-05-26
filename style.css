@@ -103,7 +103,8 @@ img {
 }
 
 .article__title {
-    color: red;
+    color: rgb(217, 255, 0);
+    text-align: center;
 }
 .article img {
     display: block;
@@ -131,37 +132,24 @@ img {
 .form {
     display: flex;
     flex-direction: column;
-
     width: 100%;
 }
 
 .form__input {
-
     width: 100%;
-
     padding: 12px;
-
     margin-bottom: 15px;
-
     box-sizing: border-box;
-
     font-size: 16px;
 }
 
 .form__button {
-
     width: 100%;
-
     padding: 12px;
-
     background-color: red;
-
     color: white;
-
     border: none;
-
     font-size: 18px;
-
     cursor: pointer;
 }
 
@@ -208,4 +196,51 @@ img {
     .form {
         width: 100%;
     }
+}
+
+.color-panel {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding: 20px;
+}
+
+/* список кольорів */
+
+#colorSelect {
+
+    position: fixed;
+
+    top: 20px;
+    left: 20px;
+
+    width: 150px;
+
+    height: 40px;
+
+    font-size: 18px;
+
+    z-index: 1000;
+}
+
+/* квадрат справа зверху */
+
+#square {
+
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    width: 120px;
+
+    height: 120px;
+
+    background-color: black;
+
+    border: 3px solid white;
 }
