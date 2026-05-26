@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap </title>
+
+    
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+
+
+        .box {
+
+            border: 3px solid black;
+
+            padding: 40px;
+
+            text-align: center;
+
+            font-size: 25px;
+
+            color: white;
+
+            margin-bottom: 15px;
+        }
+
+
+        .red {
+            background-color: red;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        .green {
+            background-color: green;
+        }
+
+        .orange {
+            background-color: orange;
+        }
+
+        .purple {
+            background-color: purple;
+        }
+
+        .box img {
+
+        width: 100%;
+
+        height: 200px;
+
+        object-fit: cover;
+
+        border-radius: 10px;
+
+        margin-bottom: 10px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+<div class="container mt-4">
+
+    <!-- 1 -->
+
+    <!-- order:
+         зміна місцями на xs -->
+
+    <div class="row order-2 order-sm-1">
+
+        <!-- col-12:
+             блок на всю ширину -->
+
+        <div class="col-12">
+
+            <div class="box red">
+
+    <img
+        src="images/fer.png"
+        class="img-fluid"
+        alt="Ferrari">
+
+    <h3>Ferrari</h3>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <!-- 2  -->
+
+    <div class="row">
+
+        <!-- 
+             по 4 колонки -->
+
+        <div class="col-12 col-md-4">
+
+            <div class="box blue">
+
+        <img
+            src="images/redbull.png"
+            class="img-fluid"
+            alt="Red Bull">
+
+        <h3>Red Bull</h3>
+
+    </div>
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <div class="box green">
+
+        <img
+            src="images/mer.png"
+            class="img-fluid"
+            alt="Mercedes">
+
+        <h3>Mercedes</h3>
+
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <div class="box orange">
+
+        <img
+            src="images/will.png"
+            class="img-fluid"
+            alt="williams">
+
+        <h3>williams</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--  3 ROW -->
+
+    <div class="row">
+
+        <!-- половина екрана -->
+
+        <div class="col-6">
+
+            <div class="box purple">
+
+                <img
+            src="images/ant.png"
+            class="img-fluid"
+            alt="antonelli">
+
+        <h3>antonelli</h3>
+
+            </div>
+
+        </div>
+
+        <!-- d-none:
+             прихований блок -->
+
+        <!-- d-md-block:
+             показується на md -->
+
+        <div class="col-3 d-none d-md-block">
+
+            <div class="box blue">
+
+                <img
+            src="images/max.png"
+            class="img-fluid"
+            alt="Max Verstappen">
+
+        <h3>Max Verstappen</h3>
+
+            </div>
+
+        </div>
+
+        <div class="col-3">
+
+            <div class="box green">
+
+                <img
+            src="images/fia.png"
+            class="img-fluid"
+            alt="FIA">
+
+        <h3>FIA</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ======================
+         4 ROW
+    ======================= -->
+
+    <!-- міняється місцями -->
+
+    <div class="row order-1 order-sm-2">
+
+        <div class="col-12">
+
+            <div class="box orange">
+
+    <img src="images/ham.png" 
+        class="img-fluid"       
+        alt="Lewis Hamilton">
+
+    <h3>Lewis Hamilton</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Bootstrap JS -->
+
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+
+</script>
+
+</body>
+</html>
