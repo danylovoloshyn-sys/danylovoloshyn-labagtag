@@ -12,7 +12,7 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body >
 
 <header class="header">
     <h1 class="header__title">Formula 1 Fan Site</h1>
@@ -152,7 +152,7 @@
                 <td>Велика Британія</td>
                 <td>4</td>
             </tr>
-<tr>
+            <tr>
                 <td>Купер</td>
                 <td>Велика Британія</td>
                 <td>2</td>
@@ -239,15 +239,188 @@
 
 </section>
 
+<h2 onclick="changeFontSize('Formula 1', 40)">
+    Натисни на мене
+</h2>
+
+<p id="demoText"></p>
 </main>
 
 <div class="fixed-box">
     <img src="images/fia.png" alt="">
 </div>
 
+/*LB3*/
+<img id="moveImg" src="images/fia.png" width="80">
+
+<h2 id="clock"></h2>
+
+<div id="fadeBlock">
+
+    <h2>Formula 1</h2>
+
+</div>
+
+<select id="colorSelect">
+
+    <option value="red">Червоний</option>
+    <option value="blue">Синій</option>
+    <option value="green">Зелений</option>
+    <option value="yellow">Жовтий</option>
+    <option value="purple">Фіолетовий</option>
+
+</select>
+
+<div id="square"></div>
+
+<div id="coords"></div>
+
+<h2 id="rainbowText"></h2>
+
 <footer class="footer">
-    <p>© 2026 Formula 1 Fan Site</p>
+    <p>2026 Formula 1 Fan Site</p>
 </footer>
+<script>
+
+function changeFontSize(text, size) {
+
+    document.getElementById("demoText").innerHTML =
+        "<span style='font-size:" + size + "px'>" + text + "</span>";
+}
+
+let img = document.getElementById("moveImg");
+
+img.style.position = "absolute";
+
+setInterval(function () {
+
+    let x = Math.random() * 1000;
+    let y = Math.random() * 600;
+
+    img.style.left = x + "px";
+    img.style.top = y + "px";
+
+}, 1000);
+
+let paragraphs = document.getElementsByTagName("p");
+
+for (let i = 0; i < paragraphs.length; i++) {
+
+    paragraphs[i].setAttribute(
+        "style",
+        "font-size:15px"
+    );
+}
+
+function updateClock() {
+
+   let now = new Date();
+
+    document.getElementById("clock").innerHTML =
+        now.toLocaleTimeString();
+}
+
+setInterval(updateClock, 1000);
+
+let opacity = 1;
+
+let timer = setInterval(function () {
+
+    opacity -= 0.1;
+
+    document.getElementById("fadeBlock").style.opacity = opacity;
+
+    if (opacity <= 0) {
+
+        clearInterval(timer);
+    }
+
+}, 1000);   
+
+
+
+document.getElementById("colorSelect")
+
+.onchange = function () {
+
+    document.getElementById("square")
+    .style.backgroundColor = this.value;
+};
+
+
+setInterval(updateClock, 1000);
+
+
+document.onmousemove = function(event) {
+
+    document.getElementById("coords").innerHTML =
+
+        "X: " + event.clientX +
+        " Y: " + event.clientY;
+};
+
+document.onkeydown = function(event) {
+
+    document.getElementById("coords").innerHTML +=
+        "<br>Клавіша: " + event.key;
+};
+
+
+
+
+
+
+let S = 1000000;
+
+let p = 10;
+
+let years = 5;
+
+let perepl = (S * p / 100) * years;
+
+document.write(
+    "Переплата: " + perepl + " грн"
+);
+
+let text = "FORMULA 1";
+
+/* масив кольорів */
+
+let colors = [
+
+    "red",
+    "blue",
+    "green",
+    "orange",
+    "purple",
+    "yellow",
+
+];
+
+
+let result = "";
+
+
+for (let i = 0; i < text.length; i++) {
+
+
+    let color = colors[i % colors.length];
+
+    /* додаємо букву */
+
+    result +=
+
+        "<span style='color:" + color + "'>" +
+
+        text[i] +
+
+        "</span>";
+}
+
+document.getElementById("rainbowText")
+.innerHTML = result;
+
+</script>
 
 </body>
 </html>
