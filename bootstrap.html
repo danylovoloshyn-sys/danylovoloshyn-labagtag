@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formula 1 Bootstrap</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+
+        .box {
+            border: 3px solid black;
+            padding: 20px;
+            text-align: center;
+            font-size: 18px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .red { background-color: #dc3545; }
+        .blue { background-color: #0d6efd; }
+        .green { background-color: #198754; }
+        .orange { background-color: #fd7e14; }
+        .purple { background-color: #6f42c1; }
+
+        .box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .box ul,
+        .box ol {
+            text-align: left;
+            font-size: 16px;
+        }
+
+        .box p {
+            font-size: 16px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container mt-4 d-flex flex-column">
+
+    <!-- 4 ряд -->
+    <div class="row order-1 order-sm-4">
+        <div class="col-12">
+            <div class="box orange">
+
+                <img src="images/ham.png" alt="Lewis Hamilton">
+
+                <h3>Lewis Hamilton</h3>
+
+                <p>
+                    Один із найуспішніших пілотів в історії Формули-1.
+                    Семиразовий чемпіон світу.
+                </p>
+
+                <ol>
+                    <li>7 чемпіонських титулів</li>
+                    <li>100+ перемог</li>
+                    <li>Рекордсмен за кількістю поулів</li>
+                </ol>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- 1 ряд -->
+    <div class="row order-2 order-sm-1">
+        <div class="col-12">
+
+            <div class="box red">
+
+                <img src="images/fer.png" alt="Ferrari">
+
+                <h3>Ferrari</h3>
+
+                <p>
+                    Найстаріша та найвідоміша команда Формули-1.
+                    Бере участь у чемпіонаті з 1950 року.
+                </p>
+
+                <ol>
+                    <li>16 Кубків конструкторів</li>
+                    <li>15 чемпіонських титулів</li>
+                    <li>Понад 240 перемог</li>
+                </ol>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 2 ряд -->
+    <div class="row order-3 order-sm-2">
+
+        <div class="col-12 col-md-4">
+
+            <div class="box blue">
+
+                <img src="images/redbull.png" alt="Red Bull">
+
+                <h3>Red Bull Racing</h3>
+
+                <p>
+                    Одна з найсильніших команд сучасної Формули-1.
+                </p>
+
+                <ul>
+                    <li>Чемпіон 2022</li>
+                    <li>Чемпіон 2023</li>
+                    <li>Чемпіон 2024</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <div class="box green">
+
+                <img src="images/mer.png" alt="Mercedes">
+
+                <h3>Mercedes AMG</h3>
+
+                <p>
+                    Домінувала в епоху гібридних двигунів.
+                </p>
+
+                <ul>
+                    <li>8 Кубків конструкторів поспіль</li>
+                    <li>Lewis Hamilton</li>
+                    <li>George Russell</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-4">
+
+            <div class="box orange">
+
+                <img src="images/will.png" alt="Williams">
+
+                <h3>Williams Racing</h3>
+
+                <p>
+                    Легендарна британська команда з великою історією.
+                </p>
+
+                <ul>
+                    <li>9 Кубків конструкторів</li>
+                    <li>7 чемпіонських титулів</li>
+                    <li>Заснована у 1977 році</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 3 ряд -->
+    <div class="row order-4 order-sm-3">
+
+        <div class="col-12 col-md-6">
+
+            <div class="box purple">
+
+                <img src="images/ant.png" alt="Antonelli">
+
+                <h3>Andrea Kimi Antonelli</h3>
+
+                <p>
+                    Молодий італійський пілот команди Mercedes.
+                </p>
+
+                <table class="table table-light table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Параметр</th>
+                            <th>Значення</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Країна</td>
+                            <td>Італія</td>
+                        </tr>
+                        <tr>
+                            <td>Команда</td>
+                            <td>Mercedes</td>
+                        </tr>
+                        <tr>
+                            <td>Номер</td>
+                            <td>12</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3 d-none d-md-block">
+
+            <div class="box blue">
+
+                <img src="images/max.png" alt="Max Verstappen">
+
+                <h3>Max Verstappen</h3>
+
+                <p>
+                    Чотириразовий чемпіон світу Формули-1.
+                </p>
+
+                <ul>
+                    <li>Red Bull Racing</li>
+                    <li>Нідерланди</li>
+                    <li>Чемпіон світу</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="col-12 col-md-3">
+
+            <div class="box green">
+
+                <img src="images/fia.png" alt="FIA">
+
+                <h3>FIA</h3>
+
+                <p>
+                    Міжнародна автомобільна федерація.
+                </p>
+
+                <ul>
+                    <li>Організатор чемпіонату</li>
+                    <li>Контроль правил</li>
+                    <li>Безпека перегонів</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
